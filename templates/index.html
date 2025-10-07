@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>NER · POS · sentiment</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <div class="app-card">
+    <h1 class="main-title">NER · POS · sentiment</h1>
+
+    <label class="text-heading">Text</label>
+    <textarea id="inputText" class="main-textarea" rows="6" placeholder="Type or paste text here..."></textarea>
+
+    <div class="method-row">
+      <label><input type="radio" name="method" value="ner" checked /> NER</label>
+      <label><input type="radio" name="method" value="pos" /> POS</label>
+      <label><input type="radio" name="method" value="translate" /> sentiment</label>
+    </div>
+
+    <div id="optionsArea" class="opt-box"></div>
+
+    <div class="run-container">
+      <button id="runBtn" class="run-btn">Run</button>
+    </div>
+
+    <div id="status" style="margin-top:10px;color:#ff8a8a"></div>
+    <div style="margin-top:12px;font-size:14px;color:#ddd">Result will open on new page.</div>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
