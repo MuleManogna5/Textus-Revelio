@@ -32,5 +32,74 @@ Backend / NLP:
   - spaCy
   - NLTK / VADER
 
-    
+---
+
+###  Folder Structure 
+    ```text
+    Textus-Revelio/
+    │
+    ├── ner-ui/
+    │   ├── index.html
+    │   ├── style.css
+    │   ├── script.js
+    │   └── assets/
+    │
+    ├── backend/
+    │   ├── main.py
+    │   ├── models/
+    │   └── requirements.txt
+    │
+    ├── screenshots/
+    │   ├── input-preview.png
+    │   ├── output-preview.png 
+    │
+    └── README.md
+
+---
+
+###  Installation & Run
+    1️. Clone the repository
+       git clone https://github.com/MuleManogna5/Textus-Revelio.git
+       cd Textus-Revelio
+    2️. Backend setup
+       python -m venv venv
+       venv\Scripts\activate   
+       pip install -r requirements.txt
+       uvicorn main:app --reload
+       python app.py
+    3️. Frontend
+       cd ner-ui
+       npm install
+       npm run dev
+
+
+---
+
+###  Use Case / Who Is This For?
+- Students learning NLP
+- Beginners exploring spaCy & text analysis
+- AI/ML project demos
+- UI/UX + NLP combined projects
+- Resume & portfolio showcase
+
+---
+
+### Learning Outcomes
+- Practical NLP workflow understanding
+- Using spaCy for POS & NER
+- Sentiment analysis using VADER
+- Frontend–backend integration
+- Designing clean result-driven UI
+
+---
+
+###  Author
+Manogna M
+B.Tech Student
+Email: manognareddymule@gmail.com
+GitHub: https://github.com/MuleManogna5
+
+
+  
+
 
