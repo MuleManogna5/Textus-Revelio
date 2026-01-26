@@ -1,4 +1,4 @@
-﻿<h1>Textus Revelio</h1>
+﻿<h1 text-align = "center">Textus Revelio</h1>
 Textus Revelio is an interactive NLP web application that allows users to analyze text using different Natural Language Processing techniques like Named Entity Recognition (NER), Part-of-Speech (POS) Tagging, and Sentiment Analysis — all through a clean, visually rich UI.
 
 ---
@@ -25,6 +25,7 @@ Frontend:
   - HTML5
   - CSS3
   - JavaScript
+
 Backend / NLP:
   - Python
   - FastAPI
@@ -32,3 +33,4 @@ Backend / NLP:
   - NLTK / VADER
 
     
+
