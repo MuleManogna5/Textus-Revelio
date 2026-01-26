@@ -12,10 +12,10 @@ Users can input any sentence or paragraph, choose an analysis method, and instan
 ## 📸 Screenshots
 
 ### Input Page
-![Input Page](screenshots/input.png)
+![Input Page](screenshots/Input.png)
 
 ### Output Page
-![Output Page](screenshots/output.png)
+![Output Page](screenshots/Output.png)
 
 ---
 
@@ -111,6 +111,7 @@ GitHub: https://github.com/MuleManogna5
 
 
   
+
 
 
 
