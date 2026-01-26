@@ -8,6 +8,14 @@ Textus Revelio helps users understand text better by breaking it down linguistic
 Users can input any sentence or paragraph, choose an analysis method, and instantly view structured results in a beautiful dark-themed interface.
 
 ---
+### Screenshots
+Input Page
+![Input Page](screenshots/Input.png)
+
+Output Page
+![Outut Page](screenshots/Output.png)
+
+---
 
 ### Features
 - Named Entity Recognition (NER)
@@ -101,5 +109,6 @@ GitHub: https://github.com/MuleManogna5
 
 
   
+
 
 
