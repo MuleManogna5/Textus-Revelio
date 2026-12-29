@@ -107,7 +107,8 @@ Backend / NLP:
 Manogna M
 B.Tech Student
 Email: manognareddymule@gmail.com
-GitHub: https://github.com/MuleManogna5
+GitHub: https://github.com/Manogna-Mule
+
 
 
   
